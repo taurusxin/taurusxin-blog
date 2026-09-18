@@ -1,3 +1,15 @@
+.site-footer .public-security-beian {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+
+  img {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+}
+
 @media (prefers-color-scheme: light) {
   ::selection {
     color: #f5f5fa;

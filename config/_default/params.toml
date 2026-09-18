@@ -6,7 +6,7 @@ SortBy = "default"
 
 [footer]
 since = 2018
-customText = "Made with ❤️ in Hangzhou <br> <a href=\"https://beian.miit.gov.cn/\" target=\"_blank\">浙ICP备2022025362号-1</a>"
+customText = "Made with ❤️ in Hangzhou <br> <a href=\"https://beian.miit.gov.cn/\" target=\"_blank\">浙ICP备2022025362号-1</a> <br> <a class=\"public-security-beian\" href=\"https://beian.mps.gov.cn/#/query/webSearch?code=33010202006270\" rel=\"noreferrer\" target=\"_blank\"><img src=\"/beian.png\" alt=\"\" width=\"20\" height=\"20\">浙公网安备33010202006270号</a>"
 
 [dateFormat]
 published = ":date_full"
