@@ -75,5 +75,19 @@
     "website": "https://zhejianglao.cn/",
     "image": "zhejianglao.png",
     "description": "写写博客，发发说说"
+  },
+  {
+    "enabled": true,
+    "title": "咸鱼小窝",
+    "website": "https://blog.fishqaq.com/",
+    "image": "fishqaq.png",
+    "description": "Think Different"
+  },
+  {
+    "enabled": true,
+    "title": "RAGNote",
+    "website": "https://ragnote.top/",
+    "image": "ragnote.png",
+    "description": "Life is code. I will debug it."
   }
 ]
