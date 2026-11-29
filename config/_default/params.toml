@@ -89,11 +89,11 @@ widths = [800, 1600, 2400]
 enabled = false
 
 [cookies]
-enabled = false
+enabled = true
 showSettings = true
 
 [cookies.categories]
-analytics = false
+analytics = true
 functional = true
 
 [render.image.externalLink]

@@ -33,3 +33,6 @@ assets/jsconfig.json
 
 # hugo build logs
 *.log
+
+# Hugo cache
+/.hugo-cache

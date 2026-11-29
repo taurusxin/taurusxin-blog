@@ -6,6 +6,9 @@ theme = "hugo-theme-stack"
 title = "TaurusXin 的独立博客"
 timeout = "60s"
 
+[services.googleAnalytics]
+ID = "G-KN4M42XST7"
+
 [services.disqus]
 shortname = "taurusxin"
 
