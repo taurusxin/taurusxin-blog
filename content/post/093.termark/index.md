@@ -15,7 +15,7 @@ date: "2026-09-15T11:45:00+0800"
 
 这次想介绍的 **Termark**，就是一款把 SSH、文件传输和 AI 助手放在一起的跨平台终端工具。它吸引我的地方，是连接服务器之后要做的那些事情，也有了比较顺手的入口。
 
-官方网站：[Termark](https://www.termark.app/zh/)
+官方网站：[Termark](https://www.termark.app/?affiliateCode=HNTAH67WC6)
 
 ![Termark 深色模式主界面](https://www.termark.app/static/images/app-dark-1600.webp)
 
